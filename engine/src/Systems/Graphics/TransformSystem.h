@@ -7,7 +7,7 @@
 #include "engine/ECS/Registry.h"
 #include "engine/Scene.h"
 
-namespace engine::Graphics {
+namespace CompanionEngine::Graphics {
 
     class TransformSystem : Ecs::CoreSystem {
     public:

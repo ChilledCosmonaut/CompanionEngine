@@ -2,7 +2,7 @@
 
 #include "../../../../../src/ECS/entt.hpp"
 
-namespace engine::Physics::TriggerEvents {
+namespace CompanionEngine::Physics::TriggerEvents {
 
     /// Used for identifying entities with a trigger enter last frame (Added to both trigger and triggered)
     struct OnTriggerEnter {

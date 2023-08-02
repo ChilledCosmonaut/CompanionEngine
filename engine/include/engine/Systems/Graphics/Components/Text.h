@@ -5,7 +5,7 @@
 #include "../../../../../src/Systems/FileManager/FontLoader.h"
 #include <Assets.h>
 
-namespace engine::Graphics {
+namespace CompanionEngine::Graphics {
     /**
      * Component for text rendering.
      * Allows to render a string of text by specifying font and other properties.

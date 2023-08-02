@@ -1,7 +1,7 @@
 #include <iostream>
 #include "engine/Systems/Graphics/mesh.h"
 
-namespace engine::Graphics {
+namespace CompanionEngine::Graphics {
 
     Mesh::Mesh(vector<Vertex> vertices, vector<unsigned int> indices, vector<Texture> textures) {
         this->vertices = vertices;

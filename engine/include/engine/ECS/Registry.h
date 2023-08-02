@@ -4,7 +4,7 @@
 #include "Flags.h"
 #include "engine/Systems/Graphics/Components/Transform.h"
 
-namespace engine::Ecs {
+namespace CompanionEngine::Ecs {
 
     /**
      * Singleton wrapper for entt's registry.

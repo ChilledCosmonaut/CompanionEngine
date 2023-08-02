@@ -2,7 +2,7 @@
 
 #include <unordered_map>
 
-namespace engine::filesystem {
+namespace CompanionEngine::filesystem {
     template<typename Key, typename CacheObject>
     class Cache {
     public:

@@ -8,11 +8,11 @@
 
 #include "generated/Assets.h"
 
-namespace engine::filesystem {
+namespace CompanionEngine::filesystem {
     class FileManager;
 }
 
-namespace engine::Graphics {
+namespace CompanionEngine::Graphics {
 
     class shader {
     public:

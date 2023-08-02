@@ -1,6 +1,6 @@
 #include "engine/Systems/Input/InputManager.h"
 
-namespace engine::inputSystem {
+namespace CompanionEngine::inputSystem {
 
     InputManager *InputManager::GetInputManager() {
         if (inputManager == nullptr)

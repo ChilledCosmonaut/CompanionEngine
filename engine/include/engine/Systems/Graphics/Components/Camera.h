@@ -6,7 +6,7 @@
 
 #include "Transform.h"
 
-namespace engine::Graphics {
+namespace CompanionEngine::Graphics {
 
     /**
      * Component responsible for tracking camera data.

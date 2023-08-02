@@ -1,7 +1,7 @@
 #include <iostream>
 #include "engine/Systems/Graphics/Utils/TransformationUtils.h"
 
-namespace engine::Graphics{
+namespace CompanionEngine::Graphics{
 
     glm::mat4 TransformationUtils::GetViewMatrix(Camera &camera, Transform &transform) {
         return camera.lookAtMatrix * transform.inverseModelMatrix;

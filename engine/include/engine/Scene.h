@@ -33,13 +33,13 @@ namespace engine{
                 rootEntity = registry.create();
                 entityList.emplace_back(rootEntity);
 
-                auto &transform = engine::Ecs::Registry::AddComponent<Graphics::Transform>(rootEntity);
+                auto &transform = CompanionEngine::Ecs::Registry::AddComponent<Graphics::Transform>(rootEntity);
             }
 
             entt::entity entity = registry.create();
             entityList.emplace_back(entity);
 
-            auto &transform = engine::Ecs::Registry::AddComponent<Graphics::Transform>(entity);
+            auto &transform = CompanionEngine::Ecs::Registry::AddComponent<Graphics::Transform>(entity);
 
             Graphics::TransformationUtils::AddChildEntity(rootEntity, entity);
 

@@ -4,7 +4,7 @@
 
 #include "CoreSystem.h"
 
-namespace engine::Ecs {
+namespace CompanionEngine::Ecs {
     class CleanUpSystem : Ecs::CoreSystem {
 
     public:

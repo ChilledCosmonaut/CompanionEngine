@@ -7,7 +7,7 @@
 #include "engine/Systems/Graphics/Components/PointLight.h"
 #include "engine/Systems/Graphics/Components/SpotLight.h"
 
-namespace engine::Graphics {
+namespace CompanionEngine::Graphics {
 
     class LightingSystem {
     public:

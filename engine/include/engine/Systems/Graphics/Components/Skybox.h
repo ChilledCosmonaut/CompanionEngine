@@ -4,7 +4,7 @@
 #include "generated/Assets.h"
 #include "engine/Systems/FileManager/FileManager.h"
 
-namespace engine::Graphics {
+namespace CompanionEngine::Graphics {
 
     /**
      * Skybox Component.

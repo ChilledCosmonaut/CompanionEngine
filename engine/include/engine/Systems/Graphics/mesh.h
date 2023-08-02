@@ -12,7 +12,7 @@
 #include <vector>
 #include <utility>
 
-namespace engine::Graphics {
+namespace CompanionEngine::Graphics {
     using namespace std;
 
     struct Vertex {

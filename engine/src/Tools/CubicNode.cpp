@@ -1,6 +1,6 @@
 #include "engine/Tools/CubicNode.h"
 
-namespace engine::tools{
+namespace CompanionEngine::tools{
 
     CubicNode::CubicNode(int radiusCount, glm::vec3 globalPosition) {
         radiusCounter = radiusCount;

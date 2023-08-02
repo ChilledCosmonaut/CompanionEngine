@@ -11,7 +11,7 @@
 
 #include "../../ECS/CoreSystem.h"
 
-namespace engine::Physics {
+namespace CompanionEngine::Physics {
 
     class PhysicsSystem : Ecs::CoreSystem, public physx::PxSimulationEventCallback {
         friend class PhysicsUtils;

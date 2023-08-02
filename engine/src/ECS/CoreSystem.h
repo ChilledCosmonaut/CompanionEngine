@@ -1,6 +1,6 @@
 #pragma once
 
-namespace engine::Ecs {
+namespace CompanionEngine::Ecs {
     class CoreSystem {
 
     public:

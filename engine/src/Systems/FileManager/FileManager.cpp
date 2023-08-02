@@ -1,6 +1,6 @@
 #include "engine/Systems/FileManager/FileManager.h"
 
-namespace  engine::filesystem{
+namespace  CompanionEngine::filesystem{
 
     FileManager *FileManager::GetFileManager() {
         if (fileManager == nullptr)

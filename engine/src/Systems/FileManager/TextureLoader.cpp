@@ -1,6 +1,6 @@
 #include "TextureLoader.h"
 
-namespace engine::filesystem {
+namespace CompanionEngine::filesystem {
 
     void TextureLoader::TextureFromFile(Graphics::Texture &texture, const std::filesystem::path& filepath, bool gamma) {
 

@@ -4,14 +4,14 @@
 #include "engine/Systems/Graphics/Components/Model.h"
 #include "TransformationUtils.h"
 
-namespace engine::Graphics {
+namespace CompanionEngine::Graphics {
 
     using namespace std;
 
     class ModelUtils {
     public:
 
-        static void SetShader(Model &model, std::shared_ptr<engine::Graphics::shader> shader){
+        static void SetShader(Model &model, std::shared_ptr<CompanionEngine::Graphics::shader> shader){
             model.shader = shader;
         }
 

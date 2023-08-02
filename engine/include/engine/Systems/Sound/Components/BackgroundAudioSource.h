@@ -3,7 +3,7 @@
 #include "soloud_wav.h"
 #include "generated/Assets.h"
 
-namespace engine::soundSystem{
+namespace CompanionEngine::soundSystem{
     /// Provides component info for background audio.
     struct BackgroundAudioSource{
     public:

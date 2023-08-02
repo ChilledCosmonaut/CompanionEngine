@@ -9,7 +9,7 @@
 #include "generated/Assets.h"
 #include "engine/Systems/Graphics/mesh.h"
 
-namespace engine::filesystem {
+namespace CompanionEngine::filesystem {
     class TextureLoader {
     public:
         static void TextureFromFile(Graphics::Texture &texture, const std::filesystem::path& filepath, bool gamma = false);

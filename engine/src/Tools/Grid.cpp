@@ -2,7 +2,7 @@
 #include "engine/Tools/Grid.h"
 
 
-namespace engine::tools {
+namespace CompanionEngine::tools {
 
     Grid::Grid(glm::vec3 startPosition) {
         glm::vec3 discreteStartPosition = glm::vec3(std::floor((int) startPosition.x / nodeLength),

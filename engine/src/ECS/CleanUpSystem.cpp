@@ -1,6 +1,6 @@
 #include "CleanUpSystem.h"
 
-namespace engine::Ecs {
+namespace CompanionEngine::Ecs {
     CleanUpSystem *CleanUpSystem::GetCleanUpSystem() {
         if (cleanUpSystem == nullptr)
             cleanUpSystem = new CleanUpSystem();

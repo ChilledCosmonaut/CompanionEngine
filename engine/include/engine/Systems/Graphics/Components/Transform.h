@@ -4,7 +4,7 @@
 #include "glm/gtx/quaternion.hpp"
 #include "../../../../../src/ECS/entt.hpp"
 
-namespace engine::Graphics {
+namespace CompanionEngine::Graphics {
 
     /**
      * Component for transform info.

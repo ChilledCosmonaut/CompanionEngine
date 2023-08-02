@@ -1,6 +1,6 @@
 #pragma once
 
-namespace engine::Ecs::Flags {
+namespace CompanionEngine::Ecs::Flags {
 
     /**
      * A simple set up flag.

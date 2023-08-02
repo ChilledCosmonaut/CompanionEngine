@@ -1,7 +1,7 @@
 #pragma once
 #include "engine/Game.h"
 
-namespace engine::entityComponentSystem {
+namespace CompanionEngine::entityComponentSystem {
     class System {
 
     public:
@@ -10,21 +10,21 @@ namespace engine::entityComponentSystem {
         System(const System &) = delete;
         virtual ~System() = default;
 
-        void SetUpSystem(engine::Game &game){
-            game.onSetup.addListener([&] (engine::Game &game){
+        void SetUpSystem(CompanionEngine::Game &game){
+            game.onSetup.addListener([&] (CompanionEngine::Game &game){
                 OnSetUp(game);
             });
-            game.onUpdate.addListener([&] (engine::Game &game){
+            game.onUpdate.addListener([&] (CompanionEngine::Game &game){
                 Update(game);
             });
-            game.onDestroy.addListener([&] (engine::Game &game){
+            game.onDestroy.addListener([&] (CompanionEngine::Game &game){
                 OnShutdown(game);
             });
         }
 
     protected:
-        virtual void OnSetUp(engine::Game &game) = 0;
-        virtual void Update(engine::Game &game) = 0;
-        virtual void OnShutdown(engine::Game &game) = 0;
+        virtual void OnSetUp(CompanionEngine::Game &game) = 0;
+        virtual void Update(CompanionEngine::Game &game) = 0;
+        virtual void OnShutdown(CompanionEngine::Game &game) = 0;
     };
 }

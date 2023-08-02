@@ -4,7 +4,7 @@
 #include <list>
 #include <utility>
 
-namespace engine::events {
+namespace CompanionEngine::events {
     template<typename Owner, typename ...Args>
     class Event {
         friend Owner;

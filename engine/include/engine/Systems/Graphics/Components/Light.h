@@ -4,7 +4,7 @@
 
 #include "Transform.h"
 
-namespace engine::Graphics {
+namespace CompanionEngine::Graphics {
 
     /**
      * Parent class for all light variations.

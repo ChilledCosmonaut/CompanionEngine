@@ -1,7 +1,7 @@
 #include <iostream>
 #include "PhysicsSystem.h"
 
-namespace engine::Physics {
+namespace CompanionEngine::Physics {
 
     PhysicsSystem *PhysicsSystem::GetPhysicsSystem() {
         if (physicsSystem == nullptr)

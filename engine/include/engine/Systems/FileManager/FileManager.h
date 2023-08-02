@@ -41,7 +41,7 @@ namespace std{
     };
 }
 
-namespace engine::filesystem {
+namespace CompanionEngine::filesystem {
     namespace fs = std::filesystem;
 
     struct texture {

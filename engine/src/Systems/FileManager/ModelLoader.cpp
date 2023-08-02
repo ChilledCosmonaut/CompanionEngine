@@ -1,6 +1,6 @@
 #include "ModelLoader.h"
 
-namespace engine::filesystem {
+namespace CompanionEngine::filesystem {
 
     void ModelLoader::LoadModel(Graphics::ModelData &modelData, const std::filesystem::path &path) {
         auto model = Graphics::ModelData();

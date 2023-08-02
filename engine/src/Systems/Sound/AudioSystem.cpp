@@ -1,6 +1,6 @@
 #include "AudioSystem.h"
 
-namespace engine::soundSystem {
+namespace CompanionEngine::soundSystem {
 
     AudioSystem *AudioSystem::GetAudioSystem() {
         if (audioSystem == nullptr)

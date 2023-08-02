@@ -2,7 +2,7 @@
 
 #include <GLFW/glfw3.h>
 
-namespace engine::inputSystem {
+namespace CompanionEngine::inputSystem {
 
     /**
      * Parent class of all input groups.

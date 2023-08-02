@@ -14,7 +14,7 @@
 #include FT_FREETYPE_H
 
 
-namespace engine::filesystem {
+namespace CompanionEngine::filesystem {
 
     /// Holds all state information relevant to a character as loaded using FreeType
     struct Character {

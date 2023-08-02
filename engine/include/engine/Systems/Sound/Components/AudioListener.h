@@ -1,6 +1,6 @@
 #pragma once
 
-namespace engine::soundSystem {
+namespace CompanionEngine::soundSystem {
     /**
      * Flag for an audioListener. Required to determine the relative location for an audio source.
      */

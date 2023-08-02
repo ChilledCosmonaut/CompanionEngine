@@ -3,7 +3,7 @@
 #include <variant>
 #include "Shapes.h"
 
-namespace engine::Physics {
+namespace CompanionEngine::Physics {
 
     struct RigidBody{
     public:

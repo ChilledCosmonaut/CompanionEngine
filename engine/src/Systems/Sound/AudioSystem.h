@@ -17,7 +17,7 @@
 #include "engine/Systems/Sound/Components/BackgroundAudioSource.h"
 #include "engine/Systems/Sound/Components/AudioListener.h"
 
-namespace engine::soundSystem {
+namespace CompanionEngine::soundSystem {
     /// Provides a static class to interact with @AudioSource to provide a more spatial sound and overall control.
     class AudioSystem : Ecs::CoreSystem {
         friend class AudioSourceUtils;

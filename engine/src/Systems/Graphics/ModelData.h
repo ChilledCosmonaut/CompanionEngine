@@ -4,7 +4,7 @@
 #include "generated/Assets.h"
 
 
-namespace engine::Graphics {
+namespace CompanionEngine::Graphics {
 
     struct ModelData {
 

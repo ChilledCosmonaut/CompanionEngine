@@ -2,7 +2,7 @@
 
 #include "Light.h"
 
-namespace engine::Graphics {
+namespace CompanionEngine::Graphics {
 
     /**
      * Component for point light.

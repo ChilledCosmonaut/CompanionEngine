@@ -1,6 +1,6 @@
 #include "GraphicsSystem.h"
 
-namespace engine::Graphics {
+namespace CompanionEngine::Graphics {
 
     GraphicsSystem *GraphicsSystem::GetGraphicsSystem() {
         if (graphicsSystem == nullptr)

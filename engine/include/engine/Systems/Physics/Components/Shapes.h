@@ -2,7 +2,7 @@
 
 #include "PxPhysicsAPI.h"
 
-namespace engine::Physics::Shapes {
+namespace CompanionEngine::Physics::Shapes {
 
     enum Shapes {
         sphere, box, capsule, plane

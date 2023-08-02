@@ -8,7 +8,7 @@
 #include "generated/Assets.h"
 #include "../../../../../src/Systems/Graphics/ModelData.h"
 
-namespace engine::Graphics {
+namespace CompanionEngine::Graphics {
 
     /// Model component
     struct Model {

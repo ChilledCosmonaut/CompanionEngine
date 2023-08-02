@@ -20,7 +20,7 @@ namespace std{
 }
 
 
-namespace engine::tools {
+namespace CompanionEngine::tools {
 
     class CubicNode{
     public:

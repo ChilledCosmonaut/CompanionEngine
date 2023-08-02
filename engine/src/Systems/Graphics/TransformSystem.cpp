@@ -1,6 +1,6 @@
 #include "TransformSystem.h"
 
-namespace engine::Graphics {
+namespace CompanionEngine::Graphics {
 
     TransformSystem *TransformSystem::GetTransformSystem() {
         if (transformSystem == nullptr)

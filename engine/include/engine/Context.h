@@ -4,7 +4,7 @@
 #include <glad/glad.h>
 #include <GLFW/glfw3.h>
 
-namespace engine::context {
+namespace CompanionEngine::context {
     class Context {
     public:
         using Callback = std::function<void(Context&)>;

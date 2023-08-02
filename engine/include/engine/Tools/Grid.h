@@ -9,7 +9,7 @@
 #include "engine/GraphicsEngine/Scene.h"
 #include "engine/GraphicsEngine/Components/Model.h"*/
 
-namespace engine::tools {
+namespace CompanionEngine::tools {
 
     class Grid {
     public:

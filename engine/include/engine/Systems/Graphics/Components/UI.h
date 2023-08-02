@@ -4,7 +4,7 @@
 #include <string>
 #include <Assets.h>
 
-namespace engine::Graphics {
+namespace CompanionEngine::Graphics {
     /**
      * Component for sprite rendering.
      * Allows to render a specific image.

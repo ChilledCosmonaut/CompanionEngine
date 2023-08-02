@@ -10,7 +10,7 @@
 #include "TextureLoader.h"
 #include "../Graphics/ModelData.h"
 
-namespace engine::filesystem {
+namespace CompanionEngine::filesystem {
 
     class ModelLoader {
     public:

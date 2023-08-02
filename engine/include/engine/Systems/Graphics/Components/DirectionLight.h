@@ -4,7 +4,7 @@
 
 #include "Light.h"
 
-namespace engine::Graphics {
+namespace CompanionEngine::Graphics {
 
     /**
      * Component for directional light.

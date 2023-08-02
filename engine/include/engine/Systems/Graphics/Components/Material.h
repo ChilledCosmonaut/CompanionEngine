@@ -1,6 +1,6 @@
 #pragma once
 
-namespace engine::Graphics {
+namespace CompanionEngine::Graphics {
 
     struct Texture {
         unsigned int id;

@@ -1,7 +1,7 @@
 #include "engine/Game.h"
 
 namespace engine {
-    using Context = engine::context::Context;
+    using Context = CompanionEngine::context::Context;
 
     Game::Game(int width, int height, const std::string &title, Scene* startScene):
             context(width, height, title),

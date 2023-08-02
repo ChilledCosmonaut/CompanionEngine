@@ -17,7 +17,7 @@
 
 #include "LightingSystem.h"
 
-namespace engine::Graphics {
+namespace CompanionEngine::Graphics {
 
     class GraphicsSystem {
     public:

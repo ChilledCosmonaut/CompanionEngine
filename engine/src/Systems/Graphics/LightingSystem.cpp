@@ -1,6 +1,6 @@
 #include "LightingSystem.h"
 
-namespace engine::Graphics {
+namespace CompanionEngine::Graphics {
 
 
     std::vector<std::pair<const Transform&, const DirectionLight&>> LightingSystem::GetDirectionLightInfo(entt::registry &registry) {
