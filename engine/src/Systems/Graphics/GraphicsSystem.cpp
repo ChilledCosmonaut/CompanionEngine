@@ -1,6 +1,6 @@
 #include "GraphicsSystem.h"
 
-namespace gl3::engine::Graphics {
+namespace engine::Graphics {
 
     GraphicsSystem *GraphicsSystem::GetGraphicsSystem() {
         if (graphicsSystem == nullptr)

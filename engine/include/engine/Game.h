@@ -10,7 +10,7 @@
 #include "../../src/Systems/Graphics/TransformSystem.h"
 #include "../../src/ECS/CleanUpSystem.h"
 
-namespace gl3::engine {
+namespace engine {
     /**
      * Game class abstraction. Holds all important info for the game, like scene, context, etc.
      */

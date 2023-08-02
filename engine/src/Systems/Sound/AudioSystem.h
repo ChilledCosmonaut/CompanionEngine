@@ -17,7 +17,7 @@
 #include "engine/Systems/Sound/Components/BackgroundAudioSource.h"
 #include "engine/Systems/Sound/Components/AudioListener.h"
 
-namespace gl3::engine::soundSystem {
+namespace engine::soundSystem {
     /// Provides a static class to interact with @AudioSource to provide a more spatial sound and overall control.
     class AudioSystem : Ecs::CoreSystem {
         friend class AudioSourceUtils;

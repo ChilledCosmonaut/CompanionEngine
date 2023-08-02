@@ -4,7 +4,7 @@
 
 #include "Transform.h"
 
-namespace gl3::engine::Graphics {
+namespace engine::Graphics {
 
     /**
      * Parent class for all light variations.

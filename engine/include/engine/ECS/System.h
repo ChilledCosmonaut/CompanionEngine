@@ -1,7 +1,7 @@
 #pragma once
 #include "engine/Game.h"
 
-namespace gl3::engine::entityComponentSystem {
+namespace engine::entityComponentSystem {
     class System {
 
     public:

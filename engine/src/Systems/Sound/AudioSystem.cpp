@@ -1,6 +1,6 @@
 #include "AudioSystem.h"
 
-namespace gl3::engine::soundSystem {
+namespace engine::soundSystem {
 
     AudioSystem *AudioSystem::GetAudioSystem() {
         if (audioSystem == nullptr)

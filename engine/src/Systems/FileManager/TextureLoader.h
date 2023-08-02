@@ -9,7 +9,7 @@
 #include "generated/Assets.h"
 #include "engine/Systems/Graphics/mesh.h"
 
-namespace gl3::engine::filesystem {
+namespace engine::filesystem {
     class TextureLoader {
     public:
         static void TextureFromFile(Graphics::Texture &texture, const std::filesystem::path& filepath, bool gamma = false);

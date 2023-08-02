@@ -1,6 +1,6 @@
 #include "CleanUpSystem.h"
 
-namespace gl3::engine::Ecs {
+namespace engine::Ecs {
     CleanUpSystem *CleanUpSystem::GetCleanUpSystem() {
         if (cleanUpSystem == nullptr)
             cleanUpSystem = new CleanUpSystem();

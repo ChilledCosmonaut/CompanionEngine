@@ -1,6 +1,6 @@
 #include "engine/Systems/Input/InputManager.h"
 
-namespace gl3::engine::inputSystem {
+namespace engine::inputSystem {
 
     InputManager *InputManager::GetInputManager() {
         if (inputManager == nullptr)

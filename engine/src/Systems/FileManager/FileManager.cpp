@@ -1,6 +1,6 @@
 #include "engine/Systems/FileManager/FileManager.h"
 
-namespace  gl3::engine::filesystem{
+namespace  engine::filesystem{
 
     FileManager *FileManager::GetFileManager() {
         if (fileManager == nullptr)

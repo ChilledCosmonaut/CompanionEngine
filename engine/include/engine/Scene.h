@@ -5,7 +5,7 @@
 #include "engine/Systems/Graphics/Utils/TransformationUtils.h"
 #include "engine/ECS/Flags.h"
 
-namespace gl3::engine{
+namespace engine{
 
     /// Defines a scene structure for the game to render
     class Scene {

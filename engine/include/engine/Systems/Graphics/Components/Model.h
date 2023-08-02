@@ -8,7 +8,7 @@
 #include "generated/Assets.h"
 #include "../../../../../src/Systems/Graphics/ModelData.h"
 
-namespace gl3::engine::Graphics {
+namespace engine::Graphics {
 
     /// Model component
     struct Model {

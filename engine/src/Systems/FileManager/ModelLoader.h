@@ -10,7 +10,7 @@
 #include "TextureLoader.h"
 #include "../Graphics/ModelData.h"
 
-namespace gl3::engine::filesystem {
+namespace engine::filesystem {
 
     class ModelLoader {
     public:

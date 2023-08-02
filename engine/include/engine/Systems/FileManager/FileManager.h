@@ -41,7 +41,7 @@ namespace std{
     };
 }
 
-namespace gl3::engine::filesystem {
+namespace engine::filesystem {
     namespace fs = std::filesystem;
 
     struct texture {

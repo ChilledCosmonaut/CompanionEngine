@@ -2,7 +2,7 @@
 
 #include "../../../../../src/ECS/entt.hpp"
 
-namespace gl3::engine::Physics::TriggerEvents {
+namespace engine::Physics::TriggerEvents {
 
     /// Used for identifying entities with a trigger enter last frame (Added to both trigger and triggered)
     struct OnTriggerEnter {

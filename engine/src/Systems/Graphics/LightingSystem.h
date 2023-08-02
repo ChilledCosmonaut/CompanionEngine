@@ -7,7 +7,7 @@
 #include "engine/Systems/Graphics/Components/PointLight.h"
 #include "engine/Systems/Graphics/Components/SpotLight.h"
 
-namespace gl3::engine::Graphics {
+namespace engine::Graphics {
 
     class LightingSystem {
     public:

@@ -1,7 +1,7 @@
 #include <iostream>
 #include "engine/Systems/Graphics/mesh.h"
 
-namespace gl3::engine::Graphics {
+namespace engine::Graphics {
 
     Mesh::Mesh(vector<Vertex> vertices, vector<unsigned int> indices, vector<Texture> textures) {
         this->vertices = vertices;

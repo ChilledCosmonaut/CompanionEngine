@@ -1,6 +1,6 @@
 #include "engine/Systems/Physics/Utils/PhysicsUtils.h"
 
-entt::entity gl3::engine::Physics::PhysicsUtils::MakeRaycast(glm::vec3 origin, glm::vec3 direction, float maxDistance) {
+entt::entity engine::Physics::PhysicsUtils::MakeRaycast(glm::vec3 origin, glm::vec3 direction, float maxDistance) {
     physx::PxRaycastBuffer hitInfo;
     PhysicsSystem *physicsSystem = PhysicsSystem::GetPhysicsSystem();
 

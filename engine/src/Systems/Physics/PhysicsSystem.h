@@ -11,7 +11,7 @@
 
 #include "../../ECS/CoreSystem.h"
 
-namespace gl3::engine::Physics {
+namespace engine::Physics {
 
     class PhysicsSystem : Ecs::CoreSystem, public physx::PxSimulationEventCallback {
         friend class PhysicsUtils;

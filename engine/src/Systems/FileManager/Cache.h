@@ -2,7 +2,7 @@
 
 #include <unordered_map>
 
-namespace gl3::engine::filesystem {
+namespace engine::filesystem {
     template<typename Key, typename CacheObject>
     class Cache {
     public:

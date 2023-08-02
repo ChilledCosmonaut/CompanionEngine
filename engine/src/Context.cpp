@@ -1,7 +1,7 @@
 #include <stdexcept>
 #include "engine/Context.h"
 
-namespace gl3::engine::context {
+namespace engine::context {
     void framebuffer_size_callback(GLFWwindow *window, int width, int height) {
         glViewport(0, 0, width, height);
     }

@@ -9,7 +9,7 @@
 #include "engine/GraphicsEngine/Scene.h"
 #include "engine/GraphicsEngine/Components/Model.h"*/
 
-namespace gl3::engine::tools {
+namespace engine::tools {
 
     class Grid {
     public:

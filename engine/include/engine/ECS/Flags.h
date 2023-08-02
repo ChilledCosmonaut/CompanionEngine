@@ -1,6 +1,6 @@
 #pragma once
 
-namespace gl3::engine::Ecs::Flags {
+namespace engine::Ecs::Flags {
 
     /**
      * A simple set up flag.

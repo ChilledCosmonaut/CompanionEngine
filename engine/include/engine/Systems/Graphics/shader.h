@@ -8,11 +8,11 @@
 
 #include "generated/Assets.h"
 
-namespace gl3::engine::filesystem {
+namespace engine::filesystem {
     class FileManager;
 }
 
-namespace gl3::engine::Graphics {
+namespace engine::Graphics {
 
     class shader {
     public:

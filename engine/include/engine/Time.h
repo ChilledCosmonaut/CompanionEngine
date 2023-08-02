@@ -2,7 +2,7 @@
 
 #include <GLFW/glfw3.h>
 
-namespace gl3::engine {
+namespace engine {
 
     /// Tracks the used time up by the game cycle
     class Time {

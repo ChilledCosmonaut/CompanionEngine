@@ -6,7 +6,7 @@
 
 #include "Transform.h"
 
-namespace gl3::engine::Graphics {
+namespace engine::Graphics {
 
     /**
      * Component responsible for tracking camera data.

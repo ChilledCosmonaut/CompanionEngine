@@ -1,7 +1,7 @@
 #include "FontLoader.h"
 
-namespace gl3::engine::filesystem {
-    void gl3::engine::filesystem::FontLoader::LoadFont(std::shared_ptr<std::map<GLchar, Character>> fontMap, const std::filesystem::path &path, int fontSize) {
+namespace engine::filesystem {
+    void engine::filesystem::FontLoader::LoadFont(std::shared_ptr<std::map<GLchar, Character>> fontMap, const std::filesystem::path &path, int fontSize) {
 
         FT_Library ft;
         if (FT_Init_FreeType(&ft))

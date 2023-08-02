@@ -1,6 +1,6 @@
 #pragma once
 
-namespace gl3::engine::Graphics {
+namespace engine::Graphics {
 
     struct Texture {
         unsigned int id;

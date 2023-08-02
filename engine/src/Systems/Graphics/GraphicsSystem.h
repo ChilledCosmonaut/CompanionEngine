@@ -17,7 +17,7 @@
 
 #include "LightingSystem.h"
 
-namespace gl3::engine::Graphics {
+namespace engine::Graphics {
 
     class GraphicsSystem {
     public:

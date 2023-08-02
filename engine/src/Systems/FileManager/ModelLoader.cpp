@@ -1,6 +1,6 @@
 #include "ModelLoader.h"
 
-namespace gl3::engine::filesystem {
+namespace engine::filesystem {
 
     void ModelLoader::LoadModel(Graphics::ModelData &modelData, const std::filesystem::path &path) {
         auto model = Graphics::ModelData();

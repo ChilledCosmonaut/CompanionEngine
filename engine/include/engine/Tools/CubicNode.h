@@ -20,7 +20,7 @@ namespace std{
 }
 
 
-namespace gl3::engine::tools {
+namespace engine::tools {
 
     class CubicNode{
     public:

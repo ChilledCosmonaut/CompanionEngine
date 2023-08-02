@@ -4,7 +4,7 @@
 #include "generated/Assets.h"
 
 
-namespace gl3::engine::Graphics {
+namespace engine::Graphics {
 
     struct ModelData {
 

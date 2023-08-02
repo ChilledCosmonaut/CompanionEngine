@@ -4,7 +4,7 @@
 #include <string>
 #include <Assets.h>
 
-namespace gl3::engine::Graphics {
+namespace engine::Graphics {
     /**
      * Component for sprite rendering.
      * Allows to render a specific image.

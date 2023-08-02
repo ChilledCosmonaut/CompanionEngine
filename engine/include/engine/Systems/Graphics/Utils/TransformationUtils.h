@@ -4,7 +4,7 @@
 #include "engine/ECS/Registry.h"
 #include "engine/Systems/Graphics/Components/Camera.h"
 
-namespace gl3::engine::Graphics {
+namespace engine::Graphics {
     /**
      * Utils class with helper functions for CG math.
      * Allows to easily access common CG calculations.

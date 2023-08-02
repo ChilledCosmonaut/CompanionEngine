@@ -1,6 +1,6 @@
 #pragma once
 
-namespace gl3::engine::Ecs {
+namespace engine::Ecs {
     class CoreSystem {
 
     public:

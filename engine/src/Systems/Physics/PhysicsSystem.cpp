@@ -1,7 +1,7 @@
 #include <iostream>
 #include "PhysicsSystem.h"
 
-namespace gl3::engine::Physics {
+namespace engine::Physics {
 
     PhysicsSystem *PhysicsSystem::GetPhysicsSystem() {
         if (physicsSystem == nullptr)

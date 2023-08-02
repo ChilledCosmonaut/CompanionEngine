@@ -2,7 +2,7 @@
 
 #include "Light.h"
 
-namespace gl3::engine::Graphics {
+namespace engine::Graphics {
 
     /**
      * Component for point light.

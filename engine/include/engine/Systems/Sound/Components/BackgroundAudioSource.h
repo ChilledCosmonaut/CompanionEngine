@@ -3,7 +3,7 @@
 #include "soloud_wav.h"
 #include "generated/Assets.h"
 
-namespace gl3::engine::soundSystem{
+namespace engine::soundSystem{
     /// Provides component info for background audio.
     struct BackgroundAudioSource{
     public:

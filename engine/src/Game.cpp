@@ -1,6 +1,6 @@
 #include "engine/Game.h"
 
-namespace gl3::engine {
+namespace engine {
     using Context = engine::context::Context;
 
     Game::Game(int width, int height, const std::string &title, Scene* startScene):

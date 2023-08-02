@@ -4,7 +4,7 @@
 #include "engine/Systems/Graphics/Components/Model.h"
 #include "TransformationUtils.h"
 
-namespace gl3::engine::Graphics {
+namespace engine::Graphics {
 
     using namespace std;
 

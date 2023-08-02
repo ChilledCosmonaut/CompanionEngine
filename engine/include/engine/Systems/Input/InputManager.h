@@ -7,7 +7,7 @@
 #include "InputGroup.h"
 #include "../../../../src/ECS/CoreSystem.h"
 
-namespace gl3::engine::inputSystem {
+namespace engine::inputSystem {
     /// Manager for all input groups
     class InputManager : Ecs::CoreSystem {
     public:

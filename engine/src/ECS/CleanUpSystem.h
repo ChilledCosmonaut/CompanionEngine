@@ -4,7 +4,7 @@
 
 #include "CoreSystem.h"
 
-namespace gl3::engine::Ecs {
+namespace engine::Ecs {
     class CleanUpSystem : Ecs::CoreSystem {
 
     public:

@@ -12,7 +12,7 @@
 #include <vector>
 #include <utility>
 
-namespace gl3::engine::Graphics {
+namespace engine::Graphics {
     using namespace std;
 
     struct Vertex {

@@ -1,6 +1,6 @@
 #include "TextureLoader.h"
 
-namespace gl3::engine::filesystem {
+namespace engine::filesystem {
 
     void TextureLoader::TextureFromFile(Graphics::Texture &texture, const std::filesystem::path& filepath, bool gamma) {
 

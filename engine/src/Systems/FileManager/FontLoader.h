@@ -14,7 +14,7 @@
 #include FT_FREETYPE_H
 
 
-namespace gl3::engine::filesystem {
+namespace engine::filesystem {
 
     /// Holds all state information relevant to a character as loaded using FreeType
     struct Character {

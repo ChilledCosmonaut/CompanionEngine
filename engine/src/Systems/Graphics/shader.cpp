@@ -2,7 +2,7 @@
 
 #include "engine/Systems/Graphics/shader.h"
 
-namespace gl3::engine::Graphics {
+namespace engine::Graphics {
 
     struct glStatusData {
         int success;

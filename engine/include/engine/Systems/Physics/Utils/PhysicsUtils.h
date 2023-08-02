@@ -7,7 +7,7 @@
 #include "engine/ECS/Registry.h"
 #include "../../../../../src/Systems/Physics/PhysicsSystem.h"
 
-namespace gl3::engine::Physics{
+namespace engine::Physics{
     /// Provides a simple collection of some physics related utility functions
     class PhysicsUtils {
     public:

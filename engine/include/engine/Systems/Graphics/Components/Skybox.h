@@ -4,7 +4,7 @@
 #include "generated/Assets.h"
 #include "engine/Systems/FileManager/FileManager.h"
 
-namespace gl3::engine::Graphics {
+namespace engine::Graphics {
 
     /**
      * Skybox Component.

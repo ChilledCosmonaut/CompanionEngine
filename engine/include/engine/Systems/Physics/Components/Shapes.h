@@ -2,7 +2,7 @@
 
 #include "PxPhysicsAPI.h"
 
-namespace gl3::engine::Physics::Shapes {
+namespace engine::Physics::Shapes {
 
     enum Shapes {
         sphere, box, capsule, plane

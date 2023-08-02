@@ -1,6 +1,6 @@
 #include "LightingSystem.h"
 
-namespace gl3::engine::Graphics {
+namespace engine::Graphics {
 
 
     std::vector<std::pair<const Transform&, const DirectionLight&>> LightingSystem::GetDirectionLightInfo(entt::registry &registry) {

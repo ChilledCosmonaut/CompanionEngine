@@ -5,7 +5,7 @@
 #include "../../../../../src/Systems/FileManager/FontLoader.h"
 #include <Assets.h>
 
-namespace gl3::engine::Graphics {
+namespace engine::Graphics {
     /**
      * Component for text rendering.
      * Allows to render a string of text by specifying font and other properties.

@@ -1,6 +1,6 @@
 #include "TransformSystem.h"
 
-namespace gl3::engine::Graphics {
+namespace engine::Graphics {
 
     TransformSystem *TransformSystem::GetTransformSystem() {
         if (transformSystem == nullptr)
