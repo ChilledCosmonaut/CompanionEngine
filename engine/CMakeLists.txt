@@ -40,25 +40,26 @@ set(PYTHON_GENERATORS
 
 # Make sure that you set the Python_ROOT_DIR environment variable to
 # ensure that the desired interpreter is detected!
-find_package(Python3 COMPONENTS Interpreter)
-if (NOT ${Python3_FOUND})
-    message(FATAL_ERROR "Python is needed to generate sources.")
-endif ()
+#find_package(Python3 COMPONENTS Interpreter)
+#if (NOT ${Python3_FOUND})
+#    message(FATAL_ERROR "Python is needed to generate sources.")
+#    message(${CONDA_ROOT})
+#endif ()
+#
+#set(GENERATE_COMMAND
+#        "${Python3_EXECUTABLE}"
+#        "${CMAKE_CURRENT_SOURCE_DIR}/generate_sources.py"
+#        "${GENERATED_INCLUDE_ROOT}"
+#        "${CMAKE_CURRENT_SOURCE_DIR}")
+#
+#add_custom_command(
+#        COMMAND ${GENERATE_COMMAND}
+#
+#        # Command will be triggered if any of these are modified!
+#        DEPENDS ${PYTHON_GENERATORS}
+#
+#        # Command will be triggered if any of these are missing!
+#        OUTPUT ${GENERATED_SOURCES}
+#)
 
-set(GENERATE_COMMAND
-        "${Python3_EXECUTABLE}"
-        "${CMAKE_CURRENT_SOURCE_DIR}/generate_sources.py"
-        "${GENERATED_INCLUDE_ROOT}"
-        "${CMAKE_CURRENT_SOURCE_DIR}")
-
-add_custom_command(
-        COMMAND ${GENERATE_COMMAND}
-
-        # Command will be triggered if any of these are modified!
-        DEPENDS ${PYTHON_GENERATORS}
-
-        # Command will be triggered if any of these are missing!
-        OUTPUT ${GENERATED_SOURCES}
-)
-
-install(CODE "execute_process(COMMAND ${GENERATE_COMMAND})")
+#install(CODE "execute_process(COMMAND ${GENERATE_COMMAND})")
