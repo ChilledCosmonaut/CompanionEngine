@@ -10,7 +10,11 @@ set(GENERATED_INCLUDE_ROOT "${CMAKE_CURRENT_SOURCE_DIR}/include/generated")
 
 # Generated sources
 set(GENERATED_SOURCES
-        Assets.h)
+        Assets.h
+        src/Scheduler/SystemManager.cpp
+        src/Scheduler/SystemManager.h
+        include/engine/ECS/Scheduler.h
+        include/engine/ECS/Scheduler.h)
 
 # Place them in a path under the cmake directory
 list(TRANSFORM GENERATED_SOURCES PREPEND "${GENERATED_INCLUDE_ROOT}/")
@@ -25,7 +29,7 @@ add_library(${ENGINE_NAME} ${HEADER_LIST} ${PRIVATE_HEADER_LIST} ${SOURCE_LIST} 
 target_compile_features(${ENGINE_NAME} PRIVATE cxx_std_17)
 set_target_properties(${ENGINE_NAME} PROPERTIES LINKER_LANGUAGE CXX)
 
-target_link_libraries(${ENGINE_NAME} PUBLIC glad soloud ${CONAN_LIBS})
+target_link_libraries(${ENGINE_NAME} PUBLIC glad soloud physx::physx assimp::assimp glfw glm::glm)
 
 target_include_directories(${ENGINE_NAME} PUBLIC include/ "${GENERATED_INCLUDE_ROOT}")
 

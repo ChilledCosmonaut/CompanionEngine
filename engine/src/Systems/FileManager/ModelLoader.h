@@ -3,7 +3,7 @@
 #include <filesystem>
 #include <iostream>
 
-#include "assimp/Importer.hpp"
+#include <assim>
 #include "assimp/scene.h"
 #include "assimp/postprocess.h"
 

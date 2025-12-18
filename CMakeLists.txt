@@ -12,8 +12,15 @@ endif()
 #include(${CMAKE_BINARY_DIR}/conanbuildinfo.cmake)
 #conan_basic_setup()
 
+find_package(PhysX)
+find_package(assimp)
+find_package(freetype)
+find_package(glfw3 REQUIRED)
+find_package(glm)
+
 add_subdirectory(extern/glad)
 add_subdirectory(extern/soloud)
 add_subdirectory(engine)
+
 
 

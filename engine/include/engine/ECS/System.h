@@ -1,5 +1,6 @@
 #pragma once
 #include "engine/Game.h"
+#include "engine/ECS/Component.h"
 
 namespace CompanionEngine::entityComponentSystem {
     class System {
@@ -26,5 +27,9 @@ namespace CompanionEngine::entityComponentSystem {
         virtual void OnSetUp(CompanionEngine::Game &game) = 0;
         virtual void Update(CompanionEngine::Game &game) = 0;
         virtual void OnShutdown(CompanionEngine::Game &game) = 0;
+
+        template <typename ...Reads, typename ...Writes>
+        entt::view<Reads, const Writes>> GetComponents() {
+            for() };
     };
 }

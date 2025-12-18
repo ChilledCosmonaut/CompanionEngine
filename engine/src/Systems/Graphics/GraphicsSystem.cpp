@@ -88,7 +88,7 @@ namespace CompanionEngine::Graphics {
         glm::mat4 viewMatrix;
         glm::vec3 cameraTranslation;
 
-        auto cameraView = registry.view<Graphics::Camera, Graphics::Transform>();
+        auto cameraView = GetComponents<>();//registry.view<Graphics::Camera, Graphics::Transform>();
 
         for (auto &&[entity, camera, transform] : cameraView.each()) {
             viewMatrix = TransformationUtils::GetViewMatrix(camera,transform);
